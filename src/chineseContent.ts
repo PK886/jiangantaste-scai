@@ -28,14 +28,14 @@ const locationText: Record<string, Pick<Location, 'name' | 'shortName' | 'descri
     description: 'SCUPI 周边便捷外卖合集，从饮品、早餐面包到饭类、面类、寿司和饺子都有。',
   },
   'canteen-scupi': {
-    name: '匹兹堡学院食堂',
-    shortName: '匹兹堡食堂',
-    description: '离 SCUPI 很近的校园食堂，方便、便宜，适合课间快速解决一餐。',
+    name: '奥克兰学院食堂',
+    shortName: '奥克兰食堂',
+    description: '离奥克兰学院很近的校园食堂，方便、便宜，适合课间快速解决一餐。',
   },
   'around-scupi': {
     name: 'SCUPI 周边',
     shortName: '周边',
-    description: '散落在匹兹堡学院附近的实用小店，适合想换换口味的时候。',
+    description: '散落在奥克兰学院附近的实用小店，适合想换换口味的时候。',
   },
 };
 
