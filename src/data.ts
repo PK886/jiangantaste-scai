@@ -430,9 +430,9 @@ export const locations: Record<string, Location> = {
   },
   'canteen-dongyuan': {
     id: 'canteen-dongyuan',
-    name: 'Takeouts Around SCUPI',
+    name: 'Takeouts Around SCAI',
     shortName: 'Takeouts',
-    description: 'Convenient takeout options around SCUPI, ranging from quick drinks and breakfast bread to rice bowls, noodles, sushi-style salmon, and dumplings.',
+    description: 'Convenient takeout options around SCAI, ranging from quick drinks and breakfast bread to rice bowls, noodles, sushi-style salmon, and dumplings.',
     coverImage: '/Taste-of-jiangan/takeouts-around-scupi/cantonese-roast-goose/roast-goose-cover.png',
     theme: 'clean',
     mapCoordinates: { top: '50%', left: '65%' },
@@ -459,7 +459,7 @@ export const locations: Record<string, Location> = {
           '/Taste-of-jiangan/takeouts-around-scupi/cantonese-roast-goose/roast-goose-rice.png',
         ],
         highlights: ['Avg. 20 RMB', 'Signature Roast Duck', 'Good Value'],
-        note: 'A typical roast duck rice bowl with decent flavor and a fair portion. It is one of the better-value takeout choices near SCUPI.',
+        note: 'A typical roast duck rice bowl with decent flavor and a fair portion. It is one of the better-value takeout choices near SCAI.',
       },
       {
         id: 'takeout-salmon-craft-studio',
@@ -534,7 +534,7 @@ export const locations: Record<string, Location> = {
           '/Taste-of-jiangan/takeouts-around-scupi/yxiix/yxiix-bread.png',
         ],
         highlights: ['Avg. 30 RMB', 'Breakfast Bread', 'Better Morning Option'],
-        note: 'The bread is a better breakfast option than the SCUPI canteen for many mornings. It is simple, filling, and convenient before class.',
+        note: 'The bread is a better breakfast option than the SCAI canteen for many mornings. It is simple, filling, and convenient before class.',
       },
       {
         id: 'takeout-huanshi',
@@ -552,9 +552,9 @@ export const locations: Record<string, Location> = {
   },
   'canteen-scupi': {
     id: 'canteen-scupi',
-    name: 'The Canteen of SCUPI',
-    shortName: 'SCUPI Canteen',
-    description: 'A convenient and budget-friendly campus canteen near SCUPI, best for quick everyday meals rather than destination dining.',
+    name: 'The Canteen of SCAI',
+    shortName: 'SCAI Canteen',
+    description: 'A convenient and budget-friendly campus canteen near SCAI, best for quick everyday meals rather than destination dining.',
     coverImage: '/Taste-of-jiangan/scupi-canteen/environment/DSC_1455.JPG',
     theme: 'elegant',
     mapCoordinates: { top: '25%', left: '75%' },
@@ -632,9 +632,9 @@ export const locations: Record<string, Location> = {
   },
   'around-scupi': {
     id: 'around-scupi',
-    name: 'Around SCUPI',
-    shortName: 'Around SCUPI',
-    description: 'Hidden gems and cozy spots scattered around the SCUPI building area.',
+    name: 'Around SCAI',
+    shortName: 'Around SCAI',
+    description: 'Hidden gems and cozy spots scattered around the SCAI building area.',
     coverImage: '/Taste-of-jiangan/around-scupi/brothers-kitchen/brothers-kitchen.png',
     theme: 'vibrant',
     mapCoordinates: { top: '15%', left: '80%' },
@@ -694,7 +694,7 @@ export const locations: Record<string, Location> = {
     rating: 4.9,
     image: '/Taste-of-jiangan/around-scupi/fifteen-yuan-stir-fry/fifteen-yuan-stir-fry.png',
     highlights: ['Avg. 30-40 RMB', '15 RMB Filling Buffet', 'Freshly Cooked Dishes'],
-    note: 'A highly recommended spot around SCUPI. The 15 RMB buffet is filling, and you can also order dishes cooked fresh to order. The food tastes very good and feels like strong value for a casual meal.',
+    note: 'A highly recommended spot around SCAI. The 15 RMB buffet is filling, and you can also order dishes cooked fresh to order. The food tastes very good and feels like strong value for a casual meal.',
   },
   {
     id: 'as-8',
@@ -702,7 +702,7 @@ export const locations: Record<string, Location> = {
     rating: 4.7,
     image: '/Taste-of-jiangan/around-scupi/brothers-kitchen/brothers-kitchen.png',
     highlights: ['Avg. 30-40 RMB', 'Sichuan Cuisine', 'Good Everyday Choice'],
-    note: 'A solid Sichuan-style restaurant near SCUPI. The dishes are flavorful and practical for everyday meals, especially when you want something warmer and more satisfying than canteen food.',
+    note: 'A solid Sichuan-style restaurant near SCAI. The dishes are flavorful and practical for everyday meals, especially when you want something warmer and more satisfying than canteen food.',
   },
    ]
   }

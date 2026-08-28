@@ -316,7 +316,7 @@ function Home() {
     <div className="animate-in fade-in duration-500">
       <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center">
         <h1 className="text-5xl md:text-7xl font-serif font-bold text-gray-900 mb-6 tracking-tight">发现江安校园的<br/><span className="text-orange-500 italic">好味道</span></h1>
-        <p className="text-xl text-gray-600 max-w-2xl mx-auto font-light">一份面向四川大学江安校区的美食指南：食堂、小西南门、SCUPI 周边和成都好店，都在这里。</p>
+        <p className="text-xl text-gray-600 max-w-2xl mx-auto font-light">一份面向四川大学江安校区的美食指南：食堂、小西南门、SCAI 周边和成都好店，都在这里。</p>
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">

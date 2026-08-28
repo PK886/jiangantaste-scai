@@ -23,9 +23,9 @@ const locationText: Record<string, Pick<Location, 'name' | 'shortName' | 'descri
     description: '西园区域包含多个食堂和餐饮点，价格实惠、分量扎实，适合日常吃饭。',
   },
   'canteen-dongyuan': {
-    name: 'SCUPI 周边外卖',
+    name: 'SCAI 周边外卖',
     shortName: '外卖',
-    description: 'SCUPI 周边便捷外卖合集，从饮品、早餐面包到饭类、面类、寿司和饺子都有。',
+    description: 'SCAI 周边便捷外卖合集，从饮品、早餐面包到饭类、面类、寿司和饺子都有。',
   },
   'canteen-scupi': {
     name: '奥克兰学院食堂',
@@ -33,7 +33,7 @@ const locationText: Record<string, Pick<Location, 'name' | 'shortName' | 'descri
     description: '离奥克兰学院很近的校园食堂，方便、便宜，适合课间快速解决一餐。',
   },
   'around-scupi': {
-    name: 'SCUPI 周边',
+    name: 'SCAI 周边',
     shortName: '周边',
     description: '散落在奥克兰学院附近的实用小店，适合想换换口味的时候。',
   },
@@ -183,7 +183,7 @@ const itemText: Record<string, ItemText> = {
   'takeout-cantonese-roast-goose': {
     name: '广式烧鹅饭',
     highlights: ['人均 20 元', '招牌烧鸭', '性价比不错'],
-    note: '比较标准的烧鸭饭，味道和分量都还可以，是 SCUPI 附近较实用的外卖选择。',
+    note: '比较标准的烧鸭饭，味道和分量都还可以，是 SCAI 附近较实用的外卖选择。',
   },
   'takeout-salmon-craft-studio': {
     name: '海研所 三文鱼料理店',
@@ -278,12 +278,12 @@ const itemText: Record<string, ItemText> = {
   'as-7': {
     name: '15 元小炒',
     highlights: ['人均 30-40 元', '15 元自助管饱', '现炒热菜'],
-    note: 'SCUPI 周边很推荐的一家，15 元自助能吃饱，也能点现炒菜，味道和性价比都不错。',
+    note: 'SCAI 周边很推荐的一家，15 元自助能吃饱，也能点现炒菜，味道和性价比都不错。',
   },
   'as-8': {
     name: '兄弟厨房',
     highlights: ['人均 30-40 元', '川菜', '日常聚餐友好'],
-    note: 'SCUPI 附近比较稳的川菜小店，味道热闹，适合想吃得比食堂更有滋味的时候。',
+    note: 'SCAI 附近比较稳的川菜小店，味道热闹，适合想吃得比食堂更有滋味的时候。',
   },
 };
 
